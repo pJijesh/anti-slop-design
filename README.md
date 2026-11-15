@@ -118,7 +118,7 @@ after.html:  0 block, 0 tell, 0 note, 0 override(s)     exit 0
 - The test suite covers every one of the 29 rules with a positive sample, a clean page, thresholds, the tiers, overrides with and without a reason, the command line and its exit codes, determinism, each installer in a temporary directory (including that reinstalling does not duplicate the `AGENTS.md` block and that the installed linter runs), that the generated files are current, and repository hygiene.
 - Both example pages were rendered with Playwright and looked at; the screenshots in `docs/images` come from those renders.
 - The linter was run on the two example pages and gives the results shown above.
-- It was run on Node 22 here. The CI workflow covers Node 18, 20 and 22 and was not run from this environment.
+- It was run on Node 22 here. The CI workflow covers Node 18, 20 and 22 and passes on GitHub Actions.
 - It has not been measured against real agent output, so there is no claim of how much it improves a given agent's results.
 
 ## Roadmap
